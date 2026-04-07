@@ -1,0 +1,45 @@
+
+  	.card-img-top
+	{
+		width: 100%;
+	}
+	.card-bonbons
+	{
+		max-width: 250px;
+		min-height: 321px;
+	}
+	fieldset, legend
+	{
+		border: 1px solid black;
+		border-radius: 8px;
+	}
+	legend
+	{
+		font-weight: bold;
+	}
+	.warn
+	{
+		background-color: pink;
+		border: 1px solid red;
+		border-radius: 8px;
+	}
+	.good
+	{
+		background-color: lime;
+		border: 1px solid green;
+		border-radius: 8px;
+	}
+	.error_msg
+	{
+		color: red;
+		font-style: italic;
+	}
+	.plus_minus
+	{
+		width: 50px;
+		height: 50px;
+		padding: 5px;
+		border: 1px solid black;
+		border-radius: 8px;
+	}
+  
